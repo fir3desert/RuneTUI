@@ -1,4 +1,4 @@
-# runetui
+# RuneTUI
 
 A Markdown and source-code viewer and editor for the terminal, built in Rust.
 The package is called `runetui`; its command-line binary is `rtui`.
