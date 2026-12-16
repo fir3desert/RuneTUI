@@ -152,16 +152,17 @@ without a patched font.
 ## Usage
 
 ```sh
-rtui                     # open the current directory (or the last one with reopen_last_directory = true)
+rtui                     # open the current directory (or the last project if reopen_last_directory = true)
 rtui ~/notes             # open a project directory
 rtui ~/notes/today.md    # open a project and select the file
 rtui -t nord ~/notes     # start with a specific theme
 ```
 
-When no path is given, runetui restores the last project directory from its
-configuration. In a fresh directory it opens the current working directory and
-automatically previews `README.md` if one exists; otherwise it shows a welcome
-screen with the project name and path and a short table of the main keys.
+When no path is given, runetui opens the current working directory by default.
+If `reopen_last_directory = true` in the configuration, a bare `rtui` restores
+the last opened project instead. In a fresh directory it automatically previews
+`README.md` if one exists; otherwise it shows a welcome screen with the project
+name, path, and a short table of the main keys.
 
 ### Command-line options
 
